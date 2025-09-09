@@ -16,7 +16,7 @@
 # - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
 
 # Default target
-all: all-minishell
+all: all-theproject
 bonus: all
 
 # Include vars and msg module
@@ -107,7 +107,7 @@ Makefile.cfg:
 # Build targets
 # ---
 
-all-minishell: $(LIBS_MAKE_RULE) $(BIN_PATH)
+all-theproject: $(LIBS_MAKE_RULE) $(BIN_PATH)
 
 # Make the binary
 
@@ -131,7 +131,7 @@ $(OBJDIR)/%.res.o: $(RESDIR)/%
 
 -include $(DEPS)
 
-.PHONY: all-minishell norminette
+.PHONY: all-theproject norminette
 
 norminette:
 	@norminette $(SRCDIR) $(INCDIR) | grep -Ev '^Notice|OK!$$'	\
